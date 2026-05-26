@@ -1,0 +1,179 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body{
+  background: #f4f4f4;
+  padding: 20px;
+}
+
+.container{
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+
+.form-box{
+  width: 30%;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.form-box h2{
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+form{
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+input,
+textarea{
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+textarea{
+  height: 80px;
+  resize: none;
+}
+
+form button{
+  padding: 12px;
+  background: blue;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+form button:hover{
+  background: darkblue;
+}
+
+
+.table-box{
+  width: 70%;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.table-box h2{
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+
+#search{
+  width: 100%;
+  margin-bottom: 15px;
+  padding: 10px;
+}
+
+
+table{
+  width: 100%;
+  border-collapse: collapse;
+}
+
+table th,
+table td{
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+  vertical-align: middle;
+}
+
+table th{
+  background: #20113b;
+  color: white;
+}
+
+
+
+td:last-child{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.edit-btn,
+.delete-btn{
+  border: none;
+  padding: 8px 14px;
+  cursor: pointer;
+  border-radius: 5px;
+  color: white;
+  font-weight: bold;
+  min-width: 80px;
+}
+
+.edit-btn{
+  background: orange;
+}
+
+.edit-btn:hover{
+  background: darkorange;
+}
+
+.delete-btn{
+  background: red;
+}
+
+.delete-btn:hover{
+  background: darkred;
+}
+
+
+
+.clear-btn{
+  margin-top: 15px;
+  padding: 10px 15px;
+  background: rgb(131, 12, 12);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+
+@media(max-width: 900px){
+
+  .container{
+    flex-direction: column;
+  }
+
+  .form-box,
+  .table-box{
+    width: 100%;
+  }
+
+  table{
+    font-size: 12px;
+  }
+
+  .edit-btn,
+  .delete-btn{
+    padding: 6px 10px;
+    min-width: 60px;
+  }
+
+}
